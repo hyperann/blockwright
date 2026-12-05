@@ -1,0 +1,29 @@
+# gradle
+build
+.gradle
+
+# idea
+out
+*.ipr
+*.iws
+*.iml
+.idea/*
+!.idea/scopes
+
+# eclipse / vscode
+bin
+*.launch
+.settings
+.metadata
+.classpath
+.project
+.vscode
+
+# game run directories
+run
+runs
+
+.DS_Store
+
+# logs written by tests and game runs
+logs
