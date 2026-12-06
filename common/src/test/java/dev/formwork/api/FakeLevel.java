@@ -14,21 +14,21 @@ import java.util.HashMap;
 import java.util.Map;
 
 /** A world made of a map: every position is air until a test puts a block there. */
-final class FakeLevel implements BlockGetter {
+public final class FakeLevel implements BlockGetter {
 
     private final Map<BlockPos, BlockState> blocks = new HashMap<>();
 
     /** Loads Minecraft's block registry. Must run before a test touches {@link Blocks}. */
-    static void bootstrapMinecraft() {
+    public static void bootstrapMinecraft() {
         SharedConstants.tryDetectVersion();
         Bootstrap.bootStrap();
     }
 
-    FakeLevel set(BlockPos pos, Block block) {
+    public FakeLevel set(BlockPos pos, Block block) {
         return set(pos, block.defaultBlockState());
     }
 
-    FakeLevel set(BlockPos pos, BlockState state) {
+    public FakeLevel set(BlockPos pos, BlockState state) {
         blocks.put(pos.immutable(), state);
         return this;
     }
