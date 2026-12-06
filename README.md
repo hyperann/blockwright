@@ -1,4 +1,4 @@
-# Formwork
+# Blockwright
 
 A multiblock structure library for Minecraft 26.3 on **Fabric** and **NeoForge**.
 

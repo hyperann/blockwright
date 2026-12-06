@@ -11,7 +11,7 @@
     "environment": "*",
     "entrypoints": {
         "main": [
-            "dev.formwork.fabric.FormworkFabric"
+            "io.github.hyperann.blockwright.fabric.BlockwrightFabric"
         ]
     },
     "depends": {
